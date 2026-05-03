@@ -1,0 +1,6 @@
+{
+  "name": "Yojana AI",
+  "description": "An AI-powered Government Scheme Assistant for Karnataka and National schemes with smart eligibility checking, document management, and multilingual support.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["AI Recommendations", "Document Management", "Multilingual Chatbot", "Eligibility Checker"]
+}

@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-gov-deep: #1e3a8a; /* blue-900 */
+  --color-gov-primary: #2563eb; /* blue-600 */
+  --color-gov-accent: #d97706; /* amber-600 */
+  --color-gov-light: #f8fafc; /* slate-50 */
+  --color-gov-border: #e2e8f0; /* slate-200 */
+}
+
+@layer base {
+  body {
+    @apply transition-colors duration-300 bg-gov-light text-slate-900;
+  }
+}
+
+/* Accessibility Modes */
+.dyslexia-friendly {
+  font-family: 'OpenDyslexic', sans-serif !important;
+}
+
+.adhd-mode {
+  --line-height: 2;
+  --letter-spacing: 0.1em;
+}
+
+.high-contrast {
+  filter: contrast(150%);
+}
+
+.low-saturation {
+  filter: saturate(50%);
+}
+
+.invert-colors {
+  filter: invert(100%);
+}
+
+.hide-images img {
+  display: none !important;
+}
+
+.larger-text {
+  font-size: 1.15em;
+}
+
+.smaller-text {
+  font-size: 0.85em;
+}
+
